@@ -15,6 +15,14 @@ I build websites, platforms and apps, and I run the Linux servers they live on.
 | 🎨 **[SIP Designs](https://sipdesigns.nl)** | Creative studio: design, print and embroidery. |
 | 💧 **[waterapi.nl](https://waterapi.nl)** | Water data API and boating route planner. |
 
+## Client work
+
+| Client | What we built |
+|---|---|
+| ⛵ **[Zeilmakerij Kruisinga](https://zeilmakerijkruisinga.nl)** | Website for a sailmaker with an online sail configurator. |
+| ⛵ **[Zeilmakertje](https://zeilmakertje.nl)** | Website for a sailmaker. |
+| 🎨 **[Marco Schilder](https://marcoschilder.nl)** | Website with photo portfolio and project archive. |
+
 ## Tech I work with
 
 `Next.js` · `React` · `TypeScript` · `Laravel` · `PHP` · `Flutter` · `Prisma` · `MySQL/MariaDB` · `Python` · `Linux` · `Caddy` · `Blender`
