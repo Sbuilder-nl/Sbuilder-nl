@@ -13,6 +13,7 @@ I build websites, platforms and apps, and I run the Linux servers they live on.
 | 🔧 **[Vakhelder](https://vakhelder.nl)** | Fair quote platform for Dutch tradespeople: no pay-per-lead, only a small fee when you win the job. Web + app. |
 | 🖨️ **[SBuilder3D](https://sbuilder3d.nl)** | 3D printing platform: ready-to-print 3MF projects, custom designs and print services. |
 | 🎨 **[SIP Designs](https://sipdesigns.nl)** | Creative studio: design, print and embroidery. |
+| ⛵ **[mijnzeil.nl](https://mijnzeil.nl)** | Custom sail and cover configurator with live pricing, online payment and a network of partner sailmakers. |
 | 💧 **[waterapi.nl](https://waterapi.nl)** | Water data API and boating route planner. |
 
 ## Client work
